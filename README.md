@@ -53,6 +53,10 @@ Developing scalable hardware architectures for multi-antenna beamforming and ada
 ## 🏆 Awards & Recognition
 - Women in Spectrum 2025 Award – National Spectrum Consortium  
 - IEEE SSCS / EDS SEED Scholarship 2025 Award
+- Travel awards:
+    - VTC2026 - Fall: NSF Tavel Award and VTS Travel Award
+    - NRSM 2026: Travel Fellowship Award
+    - IEEE MTT-S Radio & Wireless Week 2026 (RWW2026): Travel Award
 
 ---
 ## 🤝 Volunteering & Outreach
